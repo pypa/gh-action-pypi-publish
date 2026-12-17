@@ -1,5 +1,4 @@
 # Security Policy
-
 **⚠️ Please do not file public GitHub issues for security
 vulnerabilities as they are open for everyone to see! ⚠️**
 
